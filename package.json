@@ -1,0 +1,11 @@
+{
+  "name": "u-eager-stork-81-9647-what-the-elevator-would-say-90844958",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: an elevator that held its doors for a man who took the stairs, and still holds them on six every night, in ",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
